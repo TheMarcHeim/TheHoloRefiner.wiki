@@ -31,9 +31,9 @@ of the implementation pipeline.
 
 The following desired timeline has been established:
 Date Goal
-March 19 Deploy ”Hello World” application on HoloLens
-March 26 Access calibrated images and mesh
-April 9 Interface data to C++ and perform simple operations on it
-April 23 Extract bounding box around object of interest
-May 7 Iterative mesh optimization and subdivision
-May 28 Output in Unity
+* March 19 Deploy ”Hello World” application on HoloLens
+* March 26 Access calibrated images and mesh
+* April 9 Interface data to C++ and perform simple operations on it
+* April 23 Extract bounding box around object of interest
+* May 7 Iterative mesh optimization and subdivision
+* May 28 Output in Unity
