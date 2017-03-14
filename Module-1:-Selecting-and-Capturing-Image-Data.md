@@ -8,13 +8,13 @@ Common Set Up for PhotoCapture
 
 For all three uses, we start with the same first 3 steps above
 We start by creating a PhotoCapture object
-
+> 
    PhotoCapture photoCaptureObject = null;
    void Start()
    {
        PhotoCapture.CreateAsync(false, OnPhotoCaptureCreated);
    }
-
+> 
 Next we store our object, set our parameters, and start Photo Mode
 void OnPhotoCaptureCreated(PhotoCapture captureObject)
    {
