@@ -32,3 +32,5 @@ Date Goal
 * April 23 Extract bounding box around object of interest
 * May 7 Iterative mesh optimization and subdivision
 * May 28 Output in Unity
+
+[1] [High accuracy and visibility-consistent dense multi-view stereo](https://www.google.ch/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiE-be37tbSAhXBbBoKHbr6A9kQFggfMAA&url=http%3A%2F%2Fieeexplore.ieee.org%2Fiel5%2F34%2F4359286%2F05989831.pdf&usg=AFQjCNHinSou-Y6lTh0TYVsmCj3-WQWdlQ&sig2=1qUdAd09DN9L1Q5PKnG2vw)
