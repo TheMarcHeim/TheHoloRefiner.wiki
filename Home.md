@@ -11,23 +11,18 @@ derived from [1].
 These three modules can be implemented separately trough the use of defined interfaces. The interface between
 module 1 and module 2 transfers the initial spatial mesh while the interface between module 2 and module 3 is
 committed to delivering the final improved mesh to be displayed in the HoloLens.
+
 As the modules differ in their required frameworks and performance needs they will be implemented in different
 programing languages:
-• Module 1 can make use of many functions provided by the HoloLens SDK which has C# interfaces. It will
+* Module 1 can make use of many functions provided by the HoloLens SDK which has C# interfaces. It will
 therefore be implemented in C#.
-• The success of the implementation of [1] in Module 2 is heavily dependent on its ability to process as much
+* The success of the implementation of [1] in Module 2 is heavily dependent on its ability to process as much
 data as possible. This demands the use of a low level programming language and heavily optimized geometry,
 computer vision and linear algebra libraries. Therfore we propose an implementation in C++. The ’Eigen’
 library will be used for linear algebra and OpenCV will be applied wherever it provides an adequate solution.
-• Module 3 performs the task of displaying a given 3D mesh in mixed reality. The tools that are needed in order
+* Module 3 performs the task of displaying a given 3D mesh in mixed reality. The tools that are needed in order
 to master this job are already provided by Microsoft in the form of their Unity integration and are intended
 to be used with C#.
-The three modules entail drastically different workloads. Module 2 will be far more demanding than the other
-two. This prevents a simple distribution of the work among the three group members and suggests a more flexible
-model that lets group members work where the effort is needed. This increases the initial time for all group members
-to get into the problem but can ultimately be of advantage at a later point as more people are available to conquer
-possibly arising issues. This mode of work also ensures that all group members have fully understood every aspect
-of the implementation pipeline.
 
 The following desired timeline has been established:
 Date Goal
