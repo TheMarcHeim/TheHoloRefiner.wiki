@@ -37,31 +37,3 @@ April 9 Interface data to C++ and perform simple operations on it
 April 23 Extract bounding box around object of interest
 May 7 Iterative mesh optimization and subdivision
 May 28 Output in Unity
-The main challenge of the project lies in achieving acceptable results in spite of the coarse and rather rough
-initialization mesh provided by the HoloLens which is in strong contrast to [1]. There, the mesh used as initialization
-for the refinement procedure is already quite accurate, i.e. near the true surface of the object and as such, the
-refinement is unlikely to get trapped in a local optima - a problem we might run into. A potential remedy could
-be to consider larger objects (e.g. chairs) for which the relative accuracy of the mesh provided by the HoloLens is
-higher.
-III. OUTCOMES AND DEMONSTRATION
-We will use the Microsoft HoloLens for reconstructing small objects of ’simple’ shapes such as a coffee mug or
-a flower vase. In comparison to the basic reconstruction already provided by the HoloLens, we expect to improve
-both the accuracy and the level of detail such that the resulting mesh enables recognizing the different objects by
-inspection. In order to evaluate the performance of the pipeline, we propose the following experiments:
-Module 1: Concerned with initial mesh extraction and image data selection, hence it is necessary to
-• Assess the level of reconstruction detail provided by the HoloLens, i.e. the spatial resolution of the 3D mapping.
-• Based on the results from above, determine the minimal object size for which the initial mesh is good enough
-for our subsequent refinement procedure. Requires module 2 and 3 to verify our initial guess and will thus be
-tested at the end of the project with geometrically similar objects at different scales.
-• Try different numbers of images per object and vary the baseline between the respective camera positions to
-assess the best setting. This also requires module 2 and 3.
-Module 2: Given a first version of running code for refining the reconstruction, the following questions and
-experiments are imminent:
-• Which geometries pose problems? How does the algorithm cope with wrongly initialized topologies (e.g. coffee
-mug with handle vs. cylindric initialization, i.e. initialization and final (refined) mesh are not homeomorphic)
-• Testing different backgrounds (homogeneous, cluttered, high-/low contrast w.r.t. object) and different objectsurface
-textures to test the robustness of the algorithm.
-• Assess reconstruction accuracy using simple objects (e.g. cubes) of known size and compare them with the
-results we get.
-Depending on the performance of the algorithm and the hardware, either an offline demo of selected objects will
-be presented or an online reconstruction demo if our pipeline performs at adequate speeds.
