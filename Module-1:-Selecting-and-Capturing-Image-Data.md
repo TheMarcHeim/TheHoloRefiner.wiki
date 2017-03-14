@@ -8,7 +8,7 @@ Common Set Up for PhotoCapture
 
 For all three uses, we start with the same first 3 steps above
 We start by creating a PhotoCapture object
-   PhotoCapture photoCaptureObject = null;
+    PhotoCapture photoCaptureObject = null;
        void Start()
        {
            PhotoCapture.CreateAsync(false, OnPhotoCaptureCreated);
