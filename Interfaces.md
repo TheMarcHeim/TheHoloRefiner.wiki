@@ -1,3 +1,7 @@
+# References
+
+Project NativeRefinerComponent has to be referenced in C# project as well in both assemblies.
+
 # Interfacing from module 1 to module 2
 * Save images to file.
 * Save mesh in specified file format.
