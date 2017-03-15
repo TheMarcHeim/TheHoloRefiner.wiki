@@ -10,6 +10,6 @@ execute:
 		//lambda for progress
 		asyncOp.Progress = (asyncInfo, progress) =>
 			{do UI update of progress bar};
-		var async pathOfRefinedMesh = await asyncOp
+		var async pathOfRefinedMesh = await asyncOp;
 ```
 # Interfacing from module 2 to module 3
