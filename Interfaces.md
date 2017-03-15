@@ -25,4 +25,4 @@ Project NativeRefinerComponent has to be referenced in C# project as well in bot
 ```
 	var async pathOfRefinedMesh = await asyncOp;
 ```
-* load mesh form path
+* load mesh from path
