@@ -12,7 +12,7 @@ Vertices:
     .
     .
 ```
-Triangles
+Triangles:
 ```
     T:
     t1_v1
