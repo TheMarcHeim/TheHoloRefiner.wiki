@@ -3,12 +3,16 @@
 The Mesh file format is oriented at the unity convention:
 
 file: 
+Vertices
 ```
     V:
     [v1_x,v1_y,v1_z]
     .
     .
     .
+```
+Triangles
+```
     T:
     t1_v1
     t1_v2
