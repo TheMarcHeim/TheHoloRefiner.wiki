@@ -13,6 +13,7 @@ Vertices:
     .
 ```
 Triangles:
+(in front-clockwise winding order)
 ```
     T:
     t1_v1
