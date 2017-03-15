@@ -1,5 +1,7 @@
 # Interfacing from module 1 to module 2
-execute:
+* Save images to file.
+* Save mesh in specified file format.
+* execute:
 ```
 	var refiner = new NativerRefinerComponent.NativeRefiner();
 	refiner.reset();
@@ -7,12 +9,15 @@ execute:
 		refiner.addpicture(path, CameraViewTransform, CameraProjectionTransform);
 	refiner.addInitModel(path)
 	var asyncOp = refiner.Refine()
-	//lambda for progress
+```
+* define lambda for progress updates:
+```
 	asyncOp.Progress = (asyncInfo, progress) =>
 		{do UI update of progress bar};
 
 ```
 # Interfacing from module 2 to module 3
+* execute(yields thread to other UI Threads):
 ```
 	var async pathOfRefinedMesh = await asyncOp;
 ```
