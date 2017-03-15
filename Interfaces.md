@@ -17,7 +17,8 @@
 
 ```
 # Interfacing from module 2 to module 3
-* execute(yields thread to other UI Threads):
+* execute (yields thread to other UI Threads):
 ```
 	var async pathOfRefinedMesh = await asyncOp;
 ```
+* load mesh form path
