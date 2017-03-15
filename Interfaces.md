@@ -1,3 +1,7 @@
+#Architecture
+
+![](http://i.imgur.com/4TxVyhC.png)
+
 # References
 
 Project NativeRefinerComponent has to be referenced in C# project as well in both assemblies.
