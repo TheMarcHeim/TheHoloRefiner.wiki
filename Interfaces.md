@@ -14,5 +14,5 @@ execute:
 ```
 # Interfacing from module 2 to module 3
 ```
-		var async pathOfRefinedMesh = await asyncOp;
+	var async pathOfRefinedMesh = await asyncOp;
 ```
