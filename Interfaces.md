@@ -1,5 +1,6 @@
 # Interfacing from module 1 to module 2
 execute:
+```
 		var refiner = new NativerRefinerComponent.NativeRefiner();
 		refiner.reset();
 		for all images:
@@ -10,6 +11,5 @@ execute:
 		asyncOp.Progress = (asyncInfo, progress) =>
 			{do UI update of progress bar};
 		var async pathOfRefinedMesh = await asyncOp
-
-
+```
 # Interfacing from module 2 to module 3
