@@ -8,6 +8,9 @@ Follow the instructions provided in:
 For further information on classes, structs, delegates etc. visit:
 https://docs.unity3d.com/ScriptReference/VR.WSA.WebCam.PhotoCapture.html
 
+Also very nice:
+https://developer.microsoft.com/en-us/windows/holographic/holograms_230
+
 # initial mesh capturing
 Follow the instructions provided in:
 https://developer.microsoft.com/en-us/windows/holographic/spatial_mapping_in_unity
