@@ -11,8 +11,8 @@ In the code, I implemented this permutation in the form of
 
     Eigen::Vector3d P_w(model.V(thisVertex,2), model.V(thisVertex, 0), model.V(thisVertex, 1));
 
-and 
+for the vertices and 
 
     Eigen::Vector3d N_w(model.VN(thisVertex, 2), model.VN(thisVertex, 0), model.VN(thisVertex, 1));
 
-to be continued
+for the normals (Haven't checked yet whether the normals need to be permuted the same way as the vertices - but it seems unlikely that they would use different conventions in the same .obj file). Furthermore, it would be more convenient to 
