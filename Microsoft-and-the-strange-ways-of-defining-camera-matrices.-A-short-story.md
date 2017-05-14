@@ -29,7 +29,7 @@ From the holoLens (HL) we get:
 
 Re-casting this into the form 
 
-                               | -T31 T32 -T33 -T34 |
-    cameraViewTransform_Ours = | T11 T12 -T13  T14 |
-                               | T21 T22 -T23  T24 |
-                               | 0   0    0    1   |
+                               |-T31  T32  T33 -T34 |
+    cameraViewTransform_Ours = | T11 -T12 -T13  T14 |
+                               | T21 -T22 -T23  T24 |
+                               | 0    0    0    1   |
