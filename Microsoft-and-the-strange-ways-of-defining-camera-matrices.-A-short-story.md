@@ -33,3 +33,5 @@ Re-casting this into the form
     cameraViewTransform_Ours = | T11 -T12 -T13  T14 |
                                | T21 -T22 -T23  T24 |
                                | 0    0    0    1   |
+
+To be continued (meanwhile, cf comments in code on convention for cameraViewTransform_Ours)
