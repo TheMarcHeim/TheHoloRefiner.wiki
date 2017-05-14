@@ -14,3 +14,5 @@ In the code, I implemented this permutation in the form of
 and 
 
     Eigen::Vector3d N_w(model.VN(thisVertex, 2), model.VN(thisVertex, 0), model.VN(thisVertex, 1));
+
+to be continued
