@@ -22,7 +22,7 @@ for the normals (Haven't checked yet whether the normals need to be permuted the
 
 From the holoLens (HL) we get: 
 
-                         | T11 T12 T13 T14 |
-cameraViewTransform_HL = | T21 T22 T23 T24 |
+                             | T11 T12 T13 T14 |
+    cameraViewTransform_HL = | T21 T22 T23 T24 |
 
 
