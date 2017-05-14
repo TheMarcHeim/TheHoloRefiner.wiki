@@ -15,4 +15,4 @@ for the vertices and
 
     Eigen::Vector3d N_w(model.VN(thisVertex, 2), model.VN(thisVertex, 0), model.VN(thisVertex, 1));
 
-for the normals (Haven't checked yet whether the normals need to be permuted the same way as the vertices - but it seems unlikely that they would use different conventions in the same .obj file). Furthermore, it would be more convenient to 
+for the normals (Haven't checked yet whether the normals need to be permuted the same way as the vertices - but it seems unlikely that they would use different conventions in the same .obj file). Furthermore, it would be more convenient to permute the data directly at the beginning when loading the model so that we don't have to care about it any further, **TBD**
